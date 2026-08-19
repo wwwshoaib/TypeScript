@@ -31,3 +31,23 @@ const mobin: Student = {
     isMarried: false,
     hobbies: ['Playing Cricket', 'Kite Flying']
 }
+
+//Important of type alias
+
+//tuple
+
+type studentInfo = [string, number, boolean];
+const studentInfo = ['Shoaib', 40, false];
+type Fruits = string[];
+const fruits: Fruits = ["Sylhet", "Nigeria"];
+
+//union
+type Status = "success" | "error" | "loading";
+let status: Status = "success";
+
+//primitive type
+
+type ID = number | string
+let userID: ID;
+userID = 101;
+userID = 'ST-101'
